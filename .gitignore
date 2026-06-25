@@ -1,0 +1,9 @@
+#venv
+venv
+.venv
+#log
+*.log
+#files
+#data bases
+*.db
+#.sqlite3
